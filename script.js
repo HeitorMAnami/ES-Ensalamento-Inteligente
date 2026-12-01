@@ -1,6 +1,6 @@
 const $=s=>document.querySelector(s),T=['8ºA','8ºB','9ºA','9ºB'];
 const rnd=n=>{const x=Math.sin(n*9301+49297)*233280;return x-Math.floor(x)};
-const W=[.35,.30,.20,.15],FN=['Julia','Thiago','Laura','Enzo','Helena','Davi','Isabela','Miguel','Valentina','Arthur','Livia','Caio','Manuela','Bruno','Clara','Felipe'],LN=['Lima','Souza','Pereira','Carvalho','Ribeiro','Gomes','Barbosa','Rocha'];
+const W=[.25,.25,.25,.25],FN=['Julia','Thiago','Laura','Enzo','Helena','Davi','Isabela','Miguel','Valentina','Arthur','Livia','Caio','Manuela','Bruno','Clara','Felipe'],LN=['Lima','Souza','Pereira','Carvalho','Ribeiro','Gomes','Barbosa','Rocha'];
 const NAMED=['Lucas Ferreira','Mariana Oliveira','Gabriel Santos','Ana Clara Costa','Pedro Henrique','Beatriz Almeida','Rafael Martins','Sofia Rodrigues'];
 const OT=['Elogio','Reclamação','Observação','Dificuldade de concentração','Boa participação','Dificuldade de interação'],NEG=['Reclamação','Dificuldade de concentração','Dificuldade de interação'];
 const MO=['Jun','Jul','Ago','Set','Out','Nov'];
